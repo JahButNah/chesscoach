@@ -1,0 +1,18 @@
+=== DONE ===
+- Core AST structure defined (ast.hpp)
+- Basic PGN parser (pgn_parser.[hpp/cpp]) using Boost.Spirit X3
+- Symbols table for PGN keywords (symbols.[hpp/cpp])
+- Initial normalization module (normalization.[hpp/cpp])
+- Basic visitor and test harness created (test_basic_parse.cpp, my_visitor.hpp)
+
+=== DOING ===
+- Integrating position annotation support (Boost.Spirit X3 tutorial: Annotation example)
+- Goal: attach source iterator range to each AST node for error localization and debugging
+- Current blocker: compile-time errors when saving position using `position_tagged` and `on_success`
+
+=== TODO ===
+- Verify and test position tracking with sample PGNs
+- Add extended tests for error recovery and line/column reporting
+- Refactor PGN normalization once annotation is stable
+- Document parser API and annotation behavior in README
+
