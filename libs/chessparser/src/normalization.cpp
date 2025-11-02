@@ -1,4 +1,4 @@
-#include "chessparse/normalization.hpp"
+#include "normalization.hpp"
 #include <algorithm>
 
 namespace chessparse::normalize {

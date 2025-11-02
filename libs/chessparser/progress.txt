@@ -1,18 +1,24 @@
-=== DONE ===
-- Core AST structure defined (ast.hpp)
-- Basic PGN parser (pgn_parser.[hpp/cpp]) using Boost.Spirit X3
-- Symbols table for PGN keywords (symbols.[hpp/cpp])
-- Initial normalization module (normalization.[hpp/cpp])
-- Basic visitor and test harness created (test_basic_parse.cpp, my_visitor.hpp)
+chessparser/progress.txt
 
-=== DOING ===
-- Integrating position annotation support (Boost.Spirit X3 tutorial: Annotation example)
-- Goal: attach source iterator range to each AST node for error localization and debugging
-- Current blocker: compile-time errors when saving position using `position_tagged` and `on_success`
+# ChessParser Progress
 
-=== TODO ===
-- Verify and test position tracking with sample PGNs
-- Add extended tests for error recovery and line/column reporting
-- Refactor PGN normalization once annotation is stable
-- Document parser API and annotation behavior in README
+## Done
+- Basic PGN parsing implemented in `src/pgn_parser.cpp`.
+- AST structures defined in `include/ast.hpp`.
+- Normalization routines implemented (`normalization.cpp` / `normalization.hpp`).
+- Symbols table (`symbols.cpp` / `symbols.hpp`) implemented.
+- Minimal test program skeleton in `tests/test_basic_parse.cpp`.
+
+## In Progress
+- Fix compilation errors with current g++-13 setup on WSL.
+- Adjust CMakeLists.txt for new flat include layout and tests organization.
+- Set up NerdTree for Vim source navigation.
+
+## Next Steps
+- Generate working `test_chessparser` executable.
+- Add ctags integration for Vim code navigation.
+- Consider static analysis tools: clang-tidy, cppcheck.
+- Plan runtime checks with ASan/UBSan; optionally Valgrind.
+- Expand apps/ directory with executable programs using chessparser.
+- Maintain progress.txt updates in Git for tracking.
 

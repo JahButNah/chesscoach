@@ -1,4 +1,4 @@
-#include "chessparse/symbols.hpp"
+#include "symbols.hpp"
 #include <unordered_map>
 
 namespace chessparse::symbols {
